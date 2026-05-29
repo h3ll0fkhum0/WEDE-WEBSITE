@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>1868 Cafe - Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Nunito', sans-serif; background: #fff; color: #1E2535; }
+
+
+    nav {
+      background: #1E2535;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav a { color: white; text-decoration: none; font-weight: 700; font-size: 15px; margin-left: 24px; }
+    nav a:hover { color: #FFD54F; }
+    .logo { font-family: 'Fredoka One', cursive; font-size: 24px; color: white; margin-left: 0; }
+    .logo span { color: #E8222A; }
+
+
+    .hero { background: #1E2535; text-align: center; padding: 60px 20px; }
+    .hero h1 { font-family: 'Fredoka One', cursive; font-size: 52px; color: white; margin-bottom: 12px; }
+    .hero h1 span { color: #E8222A; }
+    .hero p { font-size: 17px; color: #9AA4B8; margin-bottom: 28px; }
+    .hero img {
+      width: 340px;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 4px solid #E8222A;
+      margin-bottom: 28px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn {
+      background: #E8222A;
+      color: white;
+      padding: 14px 36px;
+      border-radius: 50px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover { background: #C01820; }
+
+ 
+    .food-section { padding: 60px 40px; text-align: center; }
+    .food-section h2 { font-family: 'Fredoka One', cursive; font-size: 32px; margin-bottom: 28px; }
+    .food-section h2 span { color: #E8222A; }
+    .food-grid {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .food-grid img {
+      width: 200px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 3px solid #eee;
+    }
+
+
+    .menu-section { padding: 0 40px 60px; text-align: center; background: #f9f9f9; padding-top: 50px; }
+    .menu-section h2 { font-family: 'Fredoka One', cursive; font-size: 32px; margin-bottom: 28px; }
+    .menu-section h2 span { color: #E8222A; }
+    .cards { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .card {
+      background: white;
+      border-radius: 14px;
+      width: 200px;
+      padding: 20px;
+      text-align: center;
+      border: 2px solid #eee;
+    }
+    .card h3 { font-family: 'Fredoka One', cursive; font-size: 18px; margin-bottom: 6px; }
+    .card p { font-size: 13px; color: #888; margin-bottom: 10px; }
+    .price {
+      background: #E8222A;
+      color: white;
+      padding: 4px 14px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+   
+    .contact-strip { background: #E8222A; color: white; text-align: center; padding: 40px 20px; }
+    .contact-strip h2 { font-family: 'Fredoka One', cursive; font-size: 28px; margin-bottom: 8px; }
+    .contact-strip p { font-size: 16px; opacity: 0.9; }
+
+
+    footer { background: #1E2535; color: #9AA4B8; text-align: center; padding: 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo"><span>1868</span> Cafe</a>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to <span>1868 Cafe</span></h1>
+    <p>Delicious food in Emdeni North. Pull up hungry, leave happy!</p>
+    <img src="assests/1868_Cafe_Poster.png" alt="1868 Cafe Poster" />
+    <a href="menu.html" class="btn">View Our Menu</a>
+  </section>
+
+  <section class="food-section">
+    <h2>Our <span>Food</span></h2>
+    <div class="food-grid">
+      <img src="assests/FOOD ITEM 1.jpg" alt="Food Item 1" />
+      <img src="assests/FOOD ITEM 2.jpg" alt="Food Item 2" />
+      <img src="assests/FOOD ITEM 3.jpg" alt="Food Item 3" />
+      <img src="assests/FOOD ITEM 4.jpg" alt="Food Item 4" />
+    </div>
+  </section>
+
+  <section class="menu-section">
+    <h2>What We <span>Serve</span></h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Kota Mince</h3>
+        <p>With atchaar and cheese</p>
+        <span class="price">R25</span>
+      </div>
+      <div class="card">
+        <h3>Dagwood</h3>
+        <p>Stacked with your choice</p>
+        <span class="price">From R35</span>
+      </div>
+      <div class="card">
+        <h3>Fried Fish</h3>
+        <p>Every Friday only!</p>
+        <span class="price">From R60</span>
+      </div>
+      <div class="card">
+        <h3>Events</h3>
+        <p>We cater for your events</p>
+        <span class="price">Ask Us</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-strip">
+    <h2>Find Us</h2>
+    <p>Sondela Street, Emdeni North &nbsp;|&nbsp; 081 732 8410</p>
+  </section>
+
+  <footer>
+    <p>© 2026 1868 Cafe. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

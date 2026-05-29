@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>1868 Cafe - Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Nunito', sans-serif; background: #fff; color: #1E2535; }
+
+    nav {
+      background: #1E2535;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav a { color: white; text-decoration: none; font-weight: 700; font-size: 15px; margin-left: 24px; }
+    nav a:hover { color: #FFD54F; }
+    .logo { font-family: 'Fredoka One', cursive; font-size: 24px; color: white; margin-left: 0; }
+    .logo span { color: #E8222A; }
+
+    .page-header { background: #1E2535; text-align: center; padding: 50px 20px; }
+    .page-header h1 { font-family: 'Fredoka One', cursive; font-size: 44px; color: white; }
+    .page-header h1 span { color: #E8222A; }
+    .page-header p { color: #9AA4B8; font-size: 16px; margin-top: 8px; }
+
+    .events-section { padding: 50px 40px; max-width: 900px; margin: 0 auto; }
+
+    .events-section h2 {
+      font-family: 'Fredoka One', cursive;
+      font-size: 26px;
+      margin-bottom: 24px;
+      border-left: 5px solid #E8222A;
+      padding-left: 14px;
+    }
+
+    .event-card {
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      border: 2px solid #eee;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .event-card img {
+      width: 260px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 3px solid #E8222A;
+    }
+    .event-info { flex: 1; min-width: 200px; }
+    .event-info .date {
+      background: #E8222A;
+      color: white;
+      font-weight: 700;
+      font-size: 13px;
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 50px;
+      margin-bottom: 10px;
+    }
+    .event-info h3 { font-family: 'Fredoka One', cursive; font-size: 22px; margin-bottom: 8px; }
+    .event-info p { font-size: 14px; color: #555; margin-bottom: 6px; line-height: 1.6; }
+    .event-info .detail { font-weight: 700; color: #1E2535; }
+
+
+    .poster-section {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .poster-section h2 {
+      font-family: 'Fredoka One', cursive;
+      font-size: 26px;
+      margin-bottom: 20px;
+      border-left: 5px solid #E8222A;
+      padding-left: 14px;
+      text-align: left;
+    }
+    .poster-section img {
+      max-width: 100%;
+      width: 480px;
+      border-radius: 14px;
+      border: 3px solid #E8222A;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    }
+
+    .catering-box {
+      background: #1E2535;
+      color: white;
+      border-radius: 14px;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .catering-box h2 {
+      font-family: 'Fredoka One', cursive;
+      font-size: 28px;
+      margin-bottom: 10px;
+      border: none;
+      padding: 0;
+    }
+    .catering-box h2 span { color: #E8222A; }
+    .catering-box p { color: #9AA4B8; font-size: 15px; margin-bottom: 16px; }
+    .catering-box a {
+      background: #E8222A;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .catering-box a:hover { background: #C01820; }
+
+    footer { background: #1E2535; color: #9AA4B8; text-align: center; padding: 20px; font-size: 14px; margin-top: 60px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo"><span>1868</span> Cafe</a>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <h1>Events &amp; <span>Catering</span></h1>
+    <p>We bring the food. You enjoy the moment.</p>
+  </section>
+
+  <div class="events-section">
+
+    <h2>Past Events</h2>
+
+
+    <div class="event-card">
+      <img src="assests/EVENT 1.jpg" alt="Mkeyz and Doctor Birthday"/>
+      <div class="event-info">
+        <div class="date">30 April 2026</div>
+        <h3>Mkeyz &amp; Doctor Birthday Celebration</h3>
+        <p class="detail">930 Zulu Street, Emndeni</p>
+        <p>Featuring: Kelvin Momo, Stokie, MDU aka TRP, Tman Xpress, De Mthuda and more.</p>
+        <p>No cooler box allowed. R100 ticket. Tickets sold at Computicket, Shoprite and Checkers.</p>
+      </div>
+    </div>
+
+
+    <div class="event-card">
+      <img src="assests/EVENT 2.jpg" alt="Trevors Denim and White"/>
+      <div class="event-info">
+        <div class="date">07 September</div>
+        <h3>Trevor's Denim &amp; White Birthday</h3>
+        <p class="detail">Kwa Trevor - 2565 Botani Street, Emndeni Ext</p>
+        <p>Presold R50. At the gate R70. VIP R100. Gate R150. Cooler box R200 till 4pm. Hubbly free.</p>
+        <p>Gates open at 1pm. Contact: 064 160 3880</p>
+      </div>
+    </div>
+
+
+    <div class="poster-section">
+      <h2>1868 Cafe <span style="color:#E8222A;">Poster</span></h2>
+      <img src="assests/1868_Cafe_Poster.png" alt="1868 Cafe Poster"/>
+    </div>
+
+
+    <div class="catering-box">
+      <h2>Need <span>Catering?</span></h2>
+      <p>We cater for birthdays, events, and parties. Get in touch and we will sort you out.</p>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 1868 Cafe. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
